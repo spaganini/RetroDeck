@@ -1,3 +1,4 @@
+<img src="RetroDeck - Amiga Clock.jpg" align="right" />
 # RetroDeck
 <b>RetroDeck</b>: an ESP32-based deck with several vintage computers themes.
 Current features:
@@ -14,7 +15,7 @@ Current features:
 <li>Sinclair ZX Spectrum</li>
 <li>a couple of terminal-text themes.</li>
 
-<img src="RetroDeck - Amiga Clock.jpg" width="30%" /> <img src="RetroDeck Amiga Weather.jpg" width="30%" /> <img src="RetroDeck Amiga Settings.jpg" width="30%" />
+<img src="RetroDeck Amiga Weather.jpg" width="30%" /> <img src="RetroDeck Amiga Settings.jpg" width="30%" /> <img src="RetroDeck Green terminal Clock.jpg" width="30%" />
 
 # How it all began...
 I started with some code for the ESP32-S3 board (Freenove, with 2.8 inches touch display) acting as a clock, Wi-Fi connected (adjusting time with NTP), along with weather forecast (open data provided), and using the touchscreen to set time-zone.
