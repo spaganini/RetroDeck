@@ -1,5 +1,5 @@
 # RetroDeck
-RetroDeck: an ESP32-based deck with several vintage computers themes.
+<b>RetroDeck</b>: an ESP32-based deck with several vintage computers themes.
 Current features:
 <li>Clock+Date</li>
 <li>Weather + 3-day forecasts</li>
@@ -25,6 +25,10 @@ Final touch involves giving it some vintage computers-inspired themes:
 
 # Requirements
 The project runs on Freenove ESP32-S3 Cyd with 2.8" touchscreen display; the board is available (at the moment) for some 30 euros on Amazon (https://www.amazon.com/Freenove-Display-ESP32-S3-240x320-Screen/dp/B0FSQF6FKN?th=1).
+
+Arduino libraries required:
+<li>LovyanGFX   (>= 1.1.x)</li>
+<li>ArduinoJson (>= 7.x)</li>
 
 # To do...
 Lots of features upcoming, stay tuned :)
