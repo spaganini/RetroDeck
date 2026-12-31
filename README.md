@@ -1,4 +1,4 @@
-<img src="RetroDeck - Amiga Clock.jpg" align="right" />
+<img src="RetroDeck - Amiga Clock.jpg" align="right" width="30%" />
 # RetroDeck
 <b>RetroDeck</b>: an ESP32-based deck with several vintage computers themes.
 Current features:
