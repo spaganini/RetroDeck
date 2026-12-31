@@ -7,6 +7,7 @@ Current features:
 <li>Three customizable news feeds (from RSS)</li>
 <li>each news title may give the corresponding URL as a live-generated QR-code so that the user may read the full news</li>
 <li>Several settings available on screen: Zone, Units (Celsius or Farenheit), screen brightness, NTP On/Off</li>
+<br />Settings screen is available both by touching clock screen or swiping right past the news screens.
 <br /><br />Five vintage computers themes are available:
 <li>Amiga,</li>
 <li>Commodore 64,</li>
