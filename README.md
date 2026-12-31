@@ -12,7 +12,7 @@ Final touch involves giving it some vintage computers-inspired themes:
 <li>a couple of terminal-text themes.</li>
 
 # Requirements
-The project runs on Freenove ESP32-S3 Cyd with 2.8" touchscreen display; the board is available (at the moment) for some 30 euros on Amazon.
+The project runs on Freenove ESP32-S3 Cyd with 2.8" touchscreen display; the board is available (at the moment) for some 30 euros on Amazon (https://www.amazon.com/Freenove-Display-ESP32-S3-240x320-Screen/dp/B0FSQF6FKN?th=1).
 
 # Disclaimer
 Idea, concept, ESP32 code by Stefano Paganini - 2026
