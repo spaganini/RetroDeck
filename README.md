@@ -15,7 +15,7 @@ Current features:
 
 # How it all began...
 I started with some code for the ESP32-S3 board (Freenove, with 2.8 inches touch display) acting as a clock, Wi-Fi connected (adjusting time with NTP), along with weather forecast (open data provided), and using the touchscreen to set time-zone.
-The added some widgets to get news from RSS feeds like CNN, BBC and italian ANSA.it.
+Then added some widgets to get news from RSS feeds like CNN, BBC and italian ANSA.it; later addes QR-code on-the-fly generation so that the user may read the full news from the original website with a smartphone.
 It flips through the screens after 5 seconds, otherwise user may be able to scroll swiping to the left and right through several screens with different information - even a "settings" screen.
 Final touch involves giving it some vintage computers-inspired themes: 
 <li>Amiga,</li>
