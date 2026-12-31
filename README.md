@@ -7,7 +7,7 @@ Current features:
 <li>Three customizable news feeds (from RSS)</li>
 <li>each news title may give the corresponding URL as a live-generated QR-code so that the user may read the full news</li>
 <li>Several settings available on screen: Zone, Units (Celsius or Farenheit), screen brightness, NTP On/Off</li>
-Five vintage computers themes are available:
+<br /><br />Five vintage computers themes are available:
 <li>Amiga,</li>
 <li>Commodore 64,</li>
 <li>Sinclair ZX Spectrum</li>
@@ -25,6 +25,9 @@ Final touch involves giving it some vintage computers-inspired themes:
 
 # Requirements
 The project runs on Freenove ESP32-S3 Cyd with 2.8" touchscreen display; the board is available (at the moment) for some 30 euros on Amazon (https://www.amazon.com/Freenove-Display-ESP32-S3-240x320-Screen/dp/B0FSQF6FKN?th=1).
+
+# To do...
+Lots of features upcoming, stay tuned :)
 
 # Disclaimer
 Idea, concept, ESP32 code by Stefano Paganini - 2026
