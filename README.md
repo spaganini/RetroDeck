@@ -14,7 +14,7 @@ Current features:
 <li>Sinclair ZX Spectrum</li>
 <li>a couple of terminal-text themes.</li>
 
-<img src="RetroDeck - Amiga Clock.jpg" />
+<img src="RetroDeck - Amiga Clock.jpg" width="30%" />
 
 # How it all began...
 I started with some code for the ESP32-S3 board (Freenove, with 2.8 inches touch display) acting as a clock, Wi-Fi connected (adjusting time with NTP), along with weather forecast (open data provided), and using the touchscreen to set time-zone.
