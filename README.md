@@ -26,6 +26,8 @@ Final touch involves giving it some vintage computers-inspired themes:
 <li>Sinclair ZX Spectrum</li>
 <li>a couple of terminal-text themes.</li>
 
+<img src="RetroDeck - Amiga News.jpg" width="30%" /> <img src="RetroDeck ZX Spectrum Clock.jpg" width="30%" /> <img src="RetroDeck Commodore 64 Settings.jpg" width="30%" />
+
 # Requirements
 The project runs on Freenove ESP32-S3 Cyd with 2.8" touchscreen display; the board is available (at the moment) for some 30 euros on Amazon (https://www.amazon.com/Freenove-Display-ESP32-S3-240x320-Screen/dp/B0FSQF6FKN?th=1).
 
