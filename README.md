@@ -13,3 +13,8 @@ Final touch involves giving it some vintage computers-inspired themes:
 
 # Requirements
 The project runs on Freenove ESP32-S3 Cyd with 2.8" touchscreen display; the board is available (at the moment) for some 30 euros on Amazon.
+
+# Disclaimer
+Idea, concept, ESP32 code by Stefano Paganini - 2026
+Part of the Emulator Javascript code built by Claude (C) Anthropic.
+All trademarks, service marks, and trade names mentioned on this site are the property of their respective owners.
