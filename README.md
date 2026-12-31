@@ -13,7 +13,7 @@ Current features:
 <li>Amiga,</li>
 <li>Commodore 64,</li>
 <li>Sinclair ZX Spectrum</li>
-<li>a couple of terminal-text themes.</li>
+<li>a couple of terminal-text themes with simulated scanlines.</li>
 
 <img src="RetroDeck Amiga Weather.jpg" width="30%" /> <img src="RetroDeck Amiga Settings.jpg" width="30%" /> <img src="RetroDeck Green terminal Clock.jpg" width="30%" />
 
