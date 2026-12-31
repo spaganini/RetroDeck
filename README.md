@@ -14,6 +14,8 @@ Current features:
 <li>Sinclair ZX Spectrum</li>
 <li>a couple of terminal-text themes.</li>
 
+<img src="RetroDeck - Amiga Clock.heic" />
+
 # How it all began...
 I started with some code for the ESP32-S3 board (Freenove, with 2.8 inches touch display) acting as a clock, Wi-Fi connected (adjusting time with NTP), along with weather forecast (open data provided), and using the touchscreen to set time-zone.
 Then added some widgets to get news from RSS feeds like CNN, BBC and italian ANSA.it; later addes QR-code on-the-fly generation so that the user may read the full news from the original website with a smartphone.
