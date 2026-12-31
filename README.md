@@ -1,5 +1,17 @@
 # RetroDeck
 RetroDeck: an ESP32-based deck with several vintage computers themes.
+Current features:
+<li>Clock+Date</li>
+<li>Weather + 3-day forecasts</li>
+<li>Moon phases (based on date + local position</li>
+<li>Three customizable news feeds (from RSS)</li>
+<li>each news title may give the corresponding URL as a live-generated QR-code so that the user may read the full news</li>
+<li>Several settings available on screen: Zone, Units (Celsius or Farenheit), screen brightness, NTP On/Off</li>
+Five vintage computers themes are available:
+<li>Amiga,</li>
+<li>Commodore 64,</li>
+<li>Sinclair ZX Spectrum</li>
+<li>a couple of terminal-text themes.</li>
 
 # How it all began...
 I started with some code for the ESP32-S3 board (Freenove, with 2.8 inches touch display) acting as a clock, Wi-Fi connected (adjusting time with NTP), along with weather forecast (open data provided), and using the touchscreen to set time-zone.
