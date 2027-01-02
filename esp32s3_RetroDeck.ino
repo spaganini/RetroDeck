@@ -1,7 +1,6 @@
 /*
  * RetroDeck: clock / weather / RSS news on ESP32-S3 2.8" touch
  * Home screen: tap the clock, or long-press any page.
- * Stefano Paganini - 2026
  * ---------------------------------------------------------------------------
  * Libraries (Library Manager):
  *   - LovyanGFX   (>= 1.1.x)
@@ -22,7 +21,6 @@
  *
  * Weather: Open-Meteo (free, no API key). News: plain RSS over HTTPS.
  *
- * Note: all news pages are provided as examples and all trademarks and trade names are property of their respective owners.
  */
 
 #include <Arduino.h>
@@ -49,6 +47,7 @@
 #include "screens.h"
 #include "net.h"
 #include "input.h"
+#include "web.h"
 
 // ============================ SETUP / LOOP ==================================
 void setup() {
@@ -75,6 +74,7 @@ void setup() {
 
 void loop() {
   handleTouch();
+  webLoop();
 
   // Auto-rotation: paused while the user interacts, resumes after AUTO_RESUME_MS.
   // Overlays (time zone list, set time) are never interrupted.
