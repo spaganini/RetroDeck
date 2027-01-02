@@ -14,8 +14,10 @@ Current features:
 <li>Sinclair ZX Spectrum</li>
 <li>a couple of terminal-text themes with simulated scanlines.</li>
 
-<img src="RetroDeckSP  Webpage.png" width="20%" align="right" />
+
 <b>Update Jan 2nd 2027: added a web server: now the RetroDeckSP may be reached via WiFi at its IP address (as per settings screen) or via <i>retrodeck.local</i>:</b>
+<img src="RetroDeckSP  Webpage.png" width="20%"  />
+<br />
 
 <img src="RetroDeck Amiga Weather.jpg" width="30%" /> <img src="RetroDeck Amiga Settings.jpg" width="30%" /> <img src="RetroDeck Green terminal Clock.jpg" width="30%" />
 
