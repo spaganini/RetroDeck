@@ -15,7 +15,7 @@ Current features:
 <li>a couple of terminal-text themes with simulated scanlines.</li>
 
 <b>Update Jan 2nd 2027: added a web server: now the RetroDeckSP may be reached via WiFi at its IP address (as per settings screen) or via <i>retrodeck.local</i>:
-<img src="RetroDeckSP  Webpage.png" />
+<img src="RetroDeckSP  Webpage.png" width="30%" />
 
 <img src="RetroDeck Amiga Weather.jpg" width="30%" /> <img src="RetroDeck Amiga Settings.jpg" width="30%" /> <img src="RetroDeck Green terminal Clock.jpg" width="30%" />
 
