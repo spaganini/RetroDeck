@@ -40,6 +40,7 @@ Arduino libraries required:
 <li>ArduinoJson (>= 7.x)</li>
 
 # To do...
+<del>Web-enabled settings page</del> DONE
 Lots of features upcoming, stay tuned :)
 
 # Disclaimer
